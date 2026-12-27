@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T08:35:42+08:00",
+  "fetched_at": "2026-12-27T09:01:21+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,109 +16,109 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-12&enddt=2026-12-26",
       "ok": true,
-      "detail": "HTTP 200, 61 KB in 86 ms"
+      "detail": "HTTP 200, 61 KB in 148 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-12&enddt=2026-12-26&from=100",
       "ok": true,
-      "detail": "HTTP 200, 5 KB in 88 ms"
+      "detail": "HTTP 200, 5 KB in 81 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 43 ms"
+      "detail": "HTTP 200, 148 KB in 153 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 139 ms"
+      "detail": "HTTP 200, 1 KB in 112 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 91 ms"
+      "detail": "HTTP 200, 361 KB in 140 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 43 ms"
+      "detail": "HTTP 200, 156 KB in 97 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 189 ms"
+      "detail": "HTTP 200, 2 KB in 96 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 538 ms"
+      "detail": "HTTP 200, 657 KB in 132 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 42 ms"
+      "detail": "HTTP 200, 153 KB in 92 ms"
     },
     {
       "name": "Good Times Restaurants Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/825324/000121465926015578/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 338 ms"
+      "detail": "HTTP 200, 2 KB in 227 ms"
     },
     {
       "name": "Good Times Restaurants Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/825324/000121465926015578/ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 164 KB in 223 ms"
+      "detail": "HTTP 200, 164 KB in 101 ms"
     },
     {
       "name": "CINTAS CORP filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/723254/000072325426000052/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 154 ms"
+      "detail": "HTTP 200, 1 KB in 90 ms"
     },
     {
       "name": "CINTAS CORP press release",
       "url": "https://www.sec.gov/Archives/edgar/data/723254/000072325426000052/ex992026-11x30.htm",
       "ok": true,
-      "detail": "HTTP 200, 342 KB in 556 ms"
+      "detail": "HTTP 200, 342 KB in 125 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 72 ms"
+      "detail": "HTTP 200, 3,175 KB in 158 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 16 ms"
+      "detail": "HTTP 200, 4,447 KB in 212 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 45 ms"
+      "detail": "HTTP 200, 2,745 KB in 144 ms"
     },
     {
       "name": "Good Times Restaurants Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000825324.json",
       "ok": true,
-      "detail": "HTTP 200, 2,542 KB in 375 ms"
+      "detail": "HTTP 200, 2,542 KB in 246 ms"
     },
     {
       "name": "CINTAS CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723254.json",
       "ok": true,
-      "detail": "HTTP 200, 3,412 KB in 30 ms"
+      "detail": "HTTP 200, 3,412 KB in 143 ms"
     }
   ],
   "files": [
