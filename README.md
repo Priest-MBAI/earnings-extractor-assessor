@@ -1,4 +1,4 @@
-# US earnings watcher
+<h1><img src=".github/banner.jpg" width="100%" alt="US Earnings Watcher. 17 confirmed, 3 unchecked. Alphabet 119,796 and Amazon 200,606, both confirmed."></h1>
 
 2 AI agents read the results of US companies. One writes down the figures. The other checks each figure against the SEC filing. **On 26 October 2026 they read 5 companies: 17 figures confirmed, 0 wrong, 3 that could not be checked.**
 
